@@ -1,0 +1,159 @@
+@media (max-width: 1080px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--header-height);
+    left: 1rem;
+    right: 1rem;
+    display: grid;
+    gap: 0.35rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: var(--shadow);
+    padding: 0.75rem;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-menu.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-menu a {
+    width: 100%;
+    border-radius: 14px;
+    padding: 0.82rem;
+  }
+
+  .facilities-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 880px) {
+  .two-column,
+  .director-card,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .director-card {
+    text-align: center;
+  }
+
+  .director-card .section-tag {
+    justify-self: center;
+  }
+
+  .stats-grid,
+  .feature-grid,
+  .notice-grid,
+  .testimonial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 70px;
+  }
+
+  .container,
+  .navbar,
+  .hero-content {
+    width: min(100% - 1rem, 1160px);
+  }
+
+  .brand img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand span {
+    max-width: 210px;
+    line-height: 1.14;
+  }
+
+  .hero {
+    min-height: calc(88svh - var(--header-height));
+    padding: 4rem 0;
+  }
+
+  .section {
+    padding: 3.35rem 0;
+  }
+
+  .hero-actions,
+  .admission-strip-inner,
+  .admission-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .btn,
+  .developer-btn {
+    width: 100%;
+  }
+
+  .stats-grid,
+  .feature-grid,
+  .facilities-grid,
+  .gallery-grid,
+  .notice-grid,
+  .testimonial-grid,
+  .timing-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    min-height: 132px;
+  }
+
+  .map-wrap,
+  .map-wrap iframe {
+    min-height: 330px;
+  }
+
+  .developer-btn {
+    justify-self: stretch;
+  }
+
+  .back-to-top,
+  .directions-float {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 2.45rem;
+  }
+
+  h2 {
+    font-size: 1.85rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .nav-menu {
+    left: 0.5rem;
+    right: 0.5rem;
+  }
+}
